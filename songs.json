@@ -1,0 +1,78 @@
+{
+  "songs": [
+    {
+      "id": "once-bitten",
+      "title": "Last Christmas",
+      "file": "ReelAudio-81091.mp3",
+      "lines": [
+        {
+          "t": 3.57,
+          "text": "",
+          "pose": "Finger on your lip, little smile"
+        },
+        {
+          "t": 6.1,
+          "text": "",
+          "pose": "Hands over your mouth"
+        },
+        {
+          "t": 8.4,
+          "text": "",
+          "pose": "Hands on your cheeks"
+        },
+        {
+          "t": 11.17,
+          "text": "",
+          "pose": "Palms out, fingers spread"
+        },
+        {
+          "t": 12.5,
+          "text": "",
+          "pose": "Make glasses with your fingers"
+        },
+        {
+          "t": 14.47,
+          "text": "",
+          "pose": "Chin on your hand"
+        },
+        {
+          "t": 17.37,
+          "text": "",
+          "pose": "Look away, then back"
+        },
+        {
+          "t": 19.4,
+          "text": "",
+          "pose": "Hand on your heart to finish"
+        }
+      ]
+    },
+    {
+      "id": "december-duet",
+      "title": "Last Christmas",
+      "file": "ReelAudio-46632.mp3",
+      "lines": [
+        {
+          "t": 1.9,
+          "text": "",
+          "pose": "Look into the lens, soft smile"
+        },
+        {
+          "t": 3.9,
+          "text": "",
+          "pose": "Chin on your hand"
+        },
+        {
+          "t": 6.7,
+          "text": "",
+          "pose": "Hide half your face"
+        },
+        {
+          "t": 8.4,
+          "text": "",
+          "pose": "Look away, then back"
+        }
+      ]
+    }
+  ]
+}
